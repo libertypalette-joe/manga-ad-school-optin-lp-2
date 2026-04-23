@@ -148,8 +148,8 @@
                 <div class="flex flex-col items-center">
                     
                     <!-- ========== 【差し替え箇所】LINE登録ボタンURL ========== -->
-                    <a href="https://lin.ee/OgXAS4y"
-   onclick="gtag('event', 'line_click', { event_category: 'engagement', event_label: 'lp_line_button_top' });"
+                   <a href="https://lin.ee/OgXAS4y"
+   onclick="event.preventDefault(); gtag('event', 'line_click_lp2_top', { event_category: 'engagement', event_label: 'lp2_line_button_top', event_callback: function(){ window.location.href='https://lin.ee/OgXAS4y'; }, transport_type: 'beacon' }); setTimeout(function(){ window.location.href='https://lin.ee/OgXAS4y'; }, 700);"
    class="w-full md:w-auto inline-flex items-center justify-center px-8 py-4 text-lg md:text-xl font-black text-white bg-line hover:bg-lineHover rounded-full btn-pop shadow-lg"
    style="border-bottom-color: #049e43;">
     <svg class="w-7 h-7 mr-2" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -376,7 +376,7 @@
                 
                 <!-- ========== 【差し替え箇所】LINE登録ボタンURL ========== -->
                 <a href="https://lin.ee/OgXAS4y"
-   onclick="gtag('event', 'line_click', { event_category: 'engagement', event_label: 'lp_line_button_bottom' });"
+   onclick="event.preventDefault(); gtag('event', 'line_click_lp2_bottom', { event_category: 'engagement', event_label: 'lp2_line_button_bottom', event_callback: function(){ window.location.href='https://lin.ee/OgXAS4y'; }, transport_type: 'beacon' }); setTimeout(function(){ window.location.href='https://lin.ee/OgXAS4y'; }, 700);"
    class="w-full md:w-auto inline-flex items-center justify-center px-8 py-5 text-xl md:text-2xl font-black text-white bg-line hover:bg-lineHover rounded-full btn-pop shadow-xl mb-8"
    style="border-bottom-color: #049e43;">
     <svg class="w-8 h-8 mr-2" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
